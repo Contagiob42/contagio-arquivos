@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "sequence": 48,
+  "publishedAt": "2027-01-10T21:05:00Z",
+  "maintenance": {
+    "active": false,
+    "startsAt": "2027-01-12T06:00:00Z",
+    "endsAt": "2027-01-12T08:00:00Z",
+    "message": "Manutenção semanal do servidor."
+  },
+  "server": {
+    "name": "Contágio",
+    "host": "jogar.exemplo.com.br",
+    "queryPort": 16261
+  },
+  "news": [
+    {
+      "id": "2027-01-10-temporada",
+      "title": "Nova temporada no ar",
+      "publishedAt": "2027-01-10T21:00:00Z",
+      "body": "O mapa foi reiniciado. Leia as regras antes de entrar.",
+      "imageUrl": null,
+      "linkUrl": null,
+      "pinned": true
+    }
+  ]
+}

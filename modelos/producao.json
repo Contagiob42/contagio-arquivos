@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "channel": "producao",
+  "sequence": 12,
+  "releaseId": "2027.01.10-1",
+  "publishedAt": "2027-01-10T21:00:00Z",
+  "minLauncherVersion": "1.0.0",
+  "gameBuild": "42.23",
+  "steamBranch": "public",
+  "workshopItems": [
+    {
+      "id": "1234567890",
+      "title": "Mod de exemplo",
+      "required": true
+    }
+  ],
+  "files": [
+    {
+      "root": "profile",
+      "path": "config/perfil-contagio.json",
+      "size": 40,
+      "sha256": "ea6791779930ebac72ea8c576578162568f7ff11bb1fe7cc59977da86046cfae",
+      "urls": [
+        "https://github.com/ORGANIZACAO/contagio-arquivos/releases/download/2027.01.10-1/config__perfil-contagio.json"
+      ]
+    },
+    {
+      "root": "profile",
+      "path": "arte/banner-temporada.txt",
+      "size": 50,
+      "sha256": "cbc455811db5cd830e20fff2e7a7d5538c5256ab39e16f5a20981c11562d35d4",
+      "urls": [
+        "https://github.com/ORGANIZACAO/contagio-arquivos/releases/download/2027.01.10-1/arte__banner-temporada.txt"
+      ]
+    }
+  ],
+  "changelog": [
+    "Novo perfil da temporada.",
+    "Banner de abertura atualizado."
+  ],
+  "rollbackOf": null
+}

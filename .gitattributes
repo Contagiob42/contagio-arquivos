@@ -1,0 +1,4 @@
+# A assinatura vale para os bytes exatos: o Git nao pode trocar fim de linha.
+site/*.json -text
+site/*.minisig -text
+chaves/*.pub -text
