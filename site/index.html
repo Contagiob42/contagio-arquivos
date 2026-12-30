@@ -3,17 +3,108 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contágio Launcher</title>
+<title>Launcher Contágio</title>
+<meta name="description" content="Baixe o launcher do servidor Contágio, de Project Zomboid B42. Versão de teste para Windows.">
+<meta property="og:title" content="Launcher Contágio">
+<meta property="og:description" content="Versão de teste para Windows. Instale, clique em Jogar e entre no servidor.">
+<meta property="og:image" content="https://launcher.contagiopz.com.br/capa.jpg">
+<meta name="theme-color" content="#121519">
+<link rel="icon" href="icone.png">
 <style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#121519;color:#F1F2F3;font-family:"Segoe UI",system-ui,sans-serif}
-main{max-width:32rem;padding:2rem}
-h1{color:#F5C542;margin:0 0 .5rem}
+@font-face{font-family:Barlow;src:url(fontes/Barlow_400Regular.ttf);font-display:swap}
+@font-face{font-family:Barlow;font-weight:600;src:url(fontes/Barlow_600SemiBold.ttf);font-display:swap}
+@font-face{font-family:"Barlow Condensed";font-weight:700;src:url(fontes/BarlowCondensed_700Bold.ttf);font-display:swap}
+:root{color-scheme:dark;--fundo:#121519;--painel:#20252b;--linha:#363d45;--amarelo:#f5c542;--texto:#f1f2f3;--apoio:#b9c0c7;--titulo:"Barlow Condensed","Arial Narrow",sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fundo);color:var(--texto);font:1.0625rem/1.55 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol,ul{margin:0;padding:0}
+h1,h2,h3{font-family:var(--titulo);line-height:1.06;text-wrap:balance}
+h1{font-size:clamp(2.1rem,5vw,3.25rem)}h2{font-size:clamp(1.8rem,3.6vw,2.4rem)}h3{font-size:1.45rem}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--amarelo)}
+a:focus-visible{outline:3px solid var(--texto);outline-offset:3px}
+.faixa{padding:clamp(2.25rem,5vw,4.25rem) max(5vw,1.1rem,calc(50% - 35rem))}
+.capa{width:100%;height:clamp(15rem,56vh,36rem);object-fit:cover;object-position:0 0}
+.baixar{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1.5rem 4rem;align-items:center}
+.baixar p{margin-top:.8rem;max-width:36rem;color:var(--apoio)}
+.botao{display:block;padding:1.15rem 1.5rem;background:var(--amarelo);color:var(--fundo);font:700 1.75rem/1.1 var(--titulo);text-align:center;text-decoration:none;clip-path:polygon(0 0,calc(100% - 1rem) 0,100% 1rem,100% 100%,0 100%)}
+.botao:hover{background:#ffd766}
+.botao:focus-visible{outline:3px solid var(--fundo);outline-offset:-8px}
+.nota{margin-top:.7rem!important;font-size:.95rem;text-align:center}
+.clara{background:var(--painel)}
+.passos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem;margin-top:1.75rem;list-style:none;counter-reset:n}
+.passos li{counter-increment:n}
+.passos h3::before{content:counter(n) ". ";color:var(--amarelo)}
+.passos p{margin-top:.5rem;color:var(--apoio)}
+.modos{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:2rem 3.5rem;align-items:center}
+.modos img{border-radius:4px}
+.modos div>div{margin-top:1.35rem}
+.modos p{margin-top:.25rem;color:var(--apoio)}
+.dois{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 4rem}
+.dois ul{margin-top:1rem;padding-left:1.15rem}.dois li{margin-top:.5rem}.dois p{margin-top:1rem}
+li::marker{color:var(--amarelo)}
+footer{border-top:1px solid var(--linha);color:var(--apoio);font-size:.9rem}
+footer p+p{margin-top:.5rem}code{overflow-wrap:anywhere;font-size:.85rem}
+@media(max-width:800px){.baixar,.modos,.dois,.passos{grid-template-columns:minmax(0,1fr)}.capa{height:auto;aspect-ratio:16/10}}
+@media(min-width:801px) and (max-width:1080px){.passos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
+<img class="capa" src="capa.jpg" width="1672" height="941" alt="Sobreviventes correm para um helicóptero ao pôr do sol, com o logo do Launcher Contágio B42">
+
 <main>
-<h1>Contágio Launcher</h1>
-<p>Este endereço distribui os avisos e as atualizações do launcher. O download ainda não está disponível.</p>
+<section class="faixa baixar">
+  <div>
+    <h1>Baixe o launcher e ajude a testar</h1>
+    <p>Ele prepara o Project Zomboid, abre o jogo com as melhorias do Contágio e leva você ao servidor. Esta é uma versão de teste, então alguma coisa pode falhar.</p>
+  </div>
+  <div>
+    <a class="botao" href="https://contagio-download.contagio.workers.dev/baixar">Entrar com o Discord e baixar</a>
+    <p class="nota">Para Windows. Versão 2026.12.30-10, 39 MB. Só para contas aprovadas na whitelist do servidor.</p>
+  </div>
+</section>
+
+<section class="faixa clara">
+  <h2>Como instalar</h2>
+  <ol class="passos">
+    <li><h3>Entre com o Discord</h3><p>Use a conta que está no Discord do Contágio e já teve a whitelist aprovada. O site confere e o download começa sozinho.</p></li>
+    <li><h3>Abra o instalador</h3><p>O programa ainda não tem assinatura digital, então o Windows pode mostrar um aviso azul. Clique em <b>Mais informações</b> e em <b>Executar assim mesmo</b>.</p></li>
+    <li><h3>Deixe a Steam aberta</h3><p>Feche o Project Zomboid, abra o Launcher Contágio e espere aparecer <b>Pronto para jogar</b>.</p></li>
+    <li><h3>Clique em Jogar</h3><p>No jogo, clique em <b>Multiplayer</b> e entre com a sua conta do servidor. As próximas versões chegam pelo launcher, que pede o mesmo login do Discord uma vez.</p></li>
+  </ol>
+</section>
+
+<section class="faixa modos">
+  <img src="viewpoint.jpg" width="1200" height="620" loading="lazy" alt="O servidor em primeira pessoa no Viewpoint, com uma besta na mão e uma ambulância ao fundo">
+  <div>
+    <h2>Três jeitos de abrir o jogo</h2>
+    <div><h3>Jogar</h3><p>Com as melhorias de desempenho e o painel de login do Contágio.</p></div>
+    <div><h3>Viewpoint 3D</h3><p>O mesmo servidor em primeira ou terceira pessoa. O launcher baixa os mods pela Steam (389 MB) e guarda um backup das suas configurações.</p></div>
+    <div><h3>Jogar vanilla</h3><p>O jogo original, sem nada do launcher.</p></div>
+  </div>
+</section>
+
+<section class="faixa clara dois">
+  <div>
+    <h2>O que você precisa</h2>
+    <ul>
+      <li>Windows 10 ou 11, de 64 bits.</li>
+      <li>Project Zomboid B42.23.0 instalado pela Steam.</li>
+      <li>Estar no Discord do Contágio com a whitelist aprovada. Se ainda não tem, peça com a sua SteamID no <a href="https://discord.gg/contagio">Discord do Contágio</a>.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Se algo falhar</h2>
+    <p>No launcher, abra <b>Diagnóstico</b>, clique em <b>Ler o relatório</b> e em <b>Copiar texto</b>. Mande no <a href="https://discord.gg/contagio">Discord</a> junto com um print e conte o que você estava fazendo.</p>
+    <p>O relatório não leva a sua senha. O launcher nunca pede a senha da Steam.</p>
+  </div>
+</section>
 </main>
+
+<footer class="faixa">
+  <p>O launcher não altera a pasta do jogo nem os saves. Para remover, use <b>Aplicativos instalados</b>, nas configurações do Windows.</p>
+  <p>Para conferir o arquivo, o SHA-256 é <code>7f334b22c289a46538f69c54123b5b280699365045e1ace1fb9ace3b25f79411</code></p>
+  <p>Launcher da comunidade Contágio, sem ligação com a The Indie Stone nem com a Valve.</p>
+</footer>
 </body>
 </html>

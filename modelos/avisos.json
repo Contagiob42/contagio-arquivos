@@ -12,16 +12,5 @@
     "name": "Contágio",
     "host": "jogar.exemplo.com.br",
     "queryPort": 16261
-  },
-  "news": [
-    {
-      "id": "2027-01-10-temporada",
-      "title": "Nova temporada no ar",
-      "publishedAt": "2027-01-10T21:00:00Z",
-      "body": "O mapa foi reiniciado. Leia as regras antes de entrar.",
-      "imageUrl": null,
-      "linkUrl": null,
-      "pinned": true
-    }
-  ]
+  }
 }

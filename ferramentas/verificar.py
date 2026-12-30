@@ -87,15 +87,6 @@ def verificar_avisos(j):
     servidor = j["server"]
     exigir(texto(servidor["name"]) and texto(servidor["host"]), "server precisa de name e host")
     exigir(inteiro(servidor["queryPort"]) and 1 <= servidor["queryPort"] <= 65535, "queryPort invalida")
-    exigir(len(j["news"]) <= 20, "no maximo 20 noticias")
-    ids = [n["id"] for n in j["news"]]
-    exigir(len(ids) == len(set(ids)), "id de noticia repetido")
-    for n in j["news"]:
-        exigir(texto(n["id"]) and texto(n["title"]) and texto(n["body"]), "noticia sem id, titulo ou texto")
-        exigir(isinstance(n["pinned"], bool), "pinned deve ser true ou false")
-        data_utc(n["publishedAt"])
-        for campo in ("imageUrl", "linkUrl"):
-            exigir(n[campo] is None or https(n[campo]), f"{campo} deve usar https://")
 
 
 def verificar_manifesto(j, canal):
@@ -103,7 +94,6 @@ def verificar_manifesto(j, canal):
     for campo in ("releaseId", "minLauncherVersion", "gameBuild", "steamBranch"):
         exigir(texto(j[campo]), f"{campo} vazio")
     exigir(j["rollbackOf"] is None or texto(j["rollbackOf"]), "rollbackOf invalido")
-    exigir(isinstance(j["changelog"], list) and all(isinstance(t, str) for t in j["changelog"]), "changelog invalido")
     for item in j["workshopItems"]:
         exigir(re.fullmatch(r"\d+", item["id"]) and texto(item["title"]), "item da Workshop invalido")
         exigir(isinstance(item["required"], bool), "required deve ser true ou false")
