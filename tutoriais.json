@@ -1,0 +1,20 @@
+{
+  "tutoriais": [
+    {
+      "id": "pedras-de-sangue",
+      "titulo": "Pedras de Sangue",
+      "descricao": "Deixe suas armas, mochilas e roupas mais fortes, até o +10.",
+      "capa": "capa.jpg",
+      "imagens": ["parte-1.png", "parte-2.png", "parte-3.png"],
+      "posicao": 1
+    },
+    {
+      "id": "economia-do-contagio",
+      "titulo": "Economia do Contágio",
+      "descricao": "Aprenda a ganhar, guardar e gastar suas moedas e a montar sua loja.",
+      "capa": "capa.jpg",
+      "imagens": ["parte-1.png", "parte-2.png", "parte-3.png", "parte-4.png"],
+      "posicao": 2
+    }
+  ]
+}
