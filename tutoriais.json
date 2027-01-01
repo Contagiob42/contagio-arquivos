@@ -79,6 +79,14 @@
       "capa": "capa.jpg",
       "imagens": ["parte-1.png", "parte-2.png", "parte-3.png"],
       "posicao": 10
+    },
+    {
+      "id": "cavalos-e-montarias",
+      "titulo": "Cavalos e Montarias",
+      "descricao": "Consiga seu cavalo, equipe, monte e proteja sua montaria.",
+      "capa": "capa.jpg",
+      "imagens": ["parte-1.png", "parte-2.png", "parte-3.png", "parte-4.png"],
+      "posicao": 11
     }
   ]
 }
