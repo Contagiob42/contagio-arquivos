@@ -7,7 +7,7 @@
       "sha256": "b4c9e82ab9c5e74950e18da0aae72dad976839ebb57ee25ad26c14485b201288",
       "size": 1174,
       "urls": [
-        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-13/LEIA-ME.txt"
+        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-14/LEIA-ME.txt"
       ]
     },
     {
@@ -16,16 +16,16 @@
       "sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5",
       "size": 160880,
       "urls": [
-        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-13/WebView2Loader.dll"
+        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-14/WebView2Loader.dll"
       ]
     },
     {
       "path": "contagio-launcher.exe",
       "root": "profile",
-      "sha256": "33f04f71a1293c6ae105929866e145321db0cf1330d3ba4ef1cef8abca8a4d8c",
-      "size": 25033216,
+      "sha256": "94a3e8c87d8e84deed3f964a0fa4763b67ff465e33e47426258336a43d36cafb",
+      "size": 50700288,
       "urls": [
-        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-13/contagio-launcher.exe"
+        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-14/contagio-launcher.exe"
       ]
     },
     {
@@ -34,7 +34,7 @@
       "sha256": "61b75e1d27324ae692255465412cd09e46ab9c0a050b189145fba269870ab36b",
       "size": 1065,
       "urls": [
-        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-13/melhorias__LICENSE-pz-horde.txt"
+        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-14/melhorias__LICENSE-pz-horde.txt"
       ]
     },
     {
@@ -43,7 +43,7 @@
       "sha256": "d66e456f57edfffc80ef9be174c88236921abc8b216a51c97860dd21225f6fa9",
       "size": 10598221,
       "urls": [
-        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-13/melhorias__contagio-engine.jar"
+        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-14/melhorias__contagio-engine.jar"
       ]
     },
     {
@@ -52,7 +52,7 @@
       "sha256": "f7df5a63d675107d96f024bbb9771fbf959e9eb42565c85792ace65e18804fc7",
       "size": 1221920,
       "urls": [
-        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-13/melhorias__contagio-painel.jar"
+        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-14/melhorias__contagio-painel.jar"
       ]
     },
     {
@@ -61,7 +61,7 @@
       "sha256": "630c9272580a718bfe910ad5f6f7b6fecd04498e1073d01bc4f7ea1664c5ce26",
       "size": 91,
       "urls": [
-        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-13/melhorias__contagio-painel.properties"
+        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-14/melhorias__contagio-painel.properties"
       ]
     },
     {
@@ -70,7 +70,7 @@
       "sha256": "061b90a24f2fc16ce438950776ac96988a5b51a8cd2a51b456308de9713e30b1",
       "size": 541,
       "urls": [
-        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-13/melhorias__contagio.properties"
+        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-14/melhorias__contagio.properties"
       ]
     },
     {
@@ -79,7 +79,7 @@
       "sha256": "1adae1150b28c2513f88ccbccadfdac47e1a2ab92ea5857af59e535fcb12fea5",
       "size": 637,
       "urls": [
-        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-13/melhorias__pacote.json"
+        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-14/melhorias__pacote.json"
       ]
     },
     {
@@ -88,7 +88,7 @@
       "sha256": "58f87d7f21f4712ae0bc3c6d6df3276a04b0b715bd9bbd34515f0d9b9fe0f259",
       "size": 171401,
       "urls": [
-        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-13/melhorias__pz-horde.jar"
+        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-14/melhorias__pz-horde.jar"
       ]
     },
     {
@@ -97,7 +97,7 @@
       "sha256": "e79a55776b559e9c1dc804d5186afbd09068f1c40afb3d20481bd608cfdb6982",
       "size": 10808656,
       "urls": [
-        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-13/melhorias__viewpoint__contagio-engine.jar"
+        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-14/melhorias__viewpoint__contagio-engine.jar"
       ]
     },
     {
@@ -106,7 +106,7 @@
       "sha256": "de1c54d8ef14e9413364a251f02035f8e19a0be198e9c49c114f0cee1e8d96cf",
       "size": 847,
       "urls": [
-        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-13/melhorias__viewpoint__contagio.properties"
+        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-14/melhorias__viewpoint__contagio.properties"
       ]
     },
     {
@@ -115,17 +115,17 @@
       "sha256": "d6fb5a8e1223d431ce7e970245976b6226d122d7595b2f4e882ff39b8770c481",
       "size": 292,
       "urls": [
-        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-13/mods-servidor.json"
+        "https://contagio-download.contagio.workers.dev/arquivos/2027.01.01-14/mods-servidor.json"
       ]
     }
   ],
   "gameBuild": "42.23.0",
   "minLauncherVersion": "0.3.0",
-  "publishedAt": "2027-01-01T03:16:58Z",
-  "releaseId": "2027.01.01-13",
+  "publishedAt": "2027-01-01T10:14:23Z",
+  "releaseId": "2027.01.01-14",
   "rollbackOf": null,
   "schemaVersion": 1,
-  "sequence": 13,
+  "sequence": 14,
   "steamBranch": "public",
   "workshopItems": []
 }
