@@ -71,6 +71,14 @@
       "capa": "capa.jpg",
       "imagens": ["parte-1.png", "parte-2.png", "parte-3.png", "parte-4.png"],
       "posicao": 9
+    },
+    {
+      "id": "zonas-toxicas",
+      "titulo": "Zonas Tóxicas",
+      "descricao": "Saiba o que protege do gás e da radiação e volte vivo.",
+      "capa": "capa.jpg",
+      "imagens": ["parte-1.png", "parte-2.png", "parte-3.png"],
+      "posicao": 10
     }
   ]
 }
