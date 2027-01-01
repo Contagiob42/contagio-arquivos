@@ -55,6 +55,14 @@
       "capa": "capa.jpg",
       "imagens": ["parte-1.png", "parte-2.png", "parte-3.png", "parte-4.png"],
       "posicao": 7
+    },
+    {
+      "id": "garagem-virtual",
+      "titulo": "Garagem Virtual",
+      "descricao": "Guarde seus veículos em segurança e retire quando quiser.",
+      "capa": "capa.jpg",
+      "imagens": ["parte-1.png", "parte-2.png", "parte-3.png"],
+      "posicao": 8
     }
   ]
 }
