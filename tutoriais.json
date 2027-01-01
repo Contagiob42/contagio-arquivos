@@ -23,6 +23,14 @@
       "capa": "capa.jpg",
       "imagens": ["parte-1.png", "parte-2.png", "parte-3.png"],
       "posicao": 3
+    },
+    {
+      "id": "vacina-contra-o-virus",
+      "titulo": "Vacina contra o Vírus",
+      "descricao": "Monte um laboratório, produza vacinas e cure a infecção zumbi.",
+      "capa": "capa.jpg",
+      "imagens": ["parte-1.png", "parte-2.png", "parte-3.png", "parte-4.png", "parte-5.png"],
+      "posicao": 4
     }
   ]
 }
