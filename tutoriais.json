@@ -15,6 +15,14 @@
       "capa": "capa.jpg",
       "imagens": ["parte-1.png", "parte-2.png", "parte-3.png", "parte-4.png"],
       "posicao": 2
+    },
+    {
+      "id": "tier-zones",
+      "titulo": "Tier Zones",
+      "descricao": "Descubra o perigo e as recompensas de cada zona do mapa.",
+      "capa": "capa.jpg",
+      "imagens": ["parte-1.png", "parte-2.png", "parte-3.png"],
+      "posicao": 3
     }
   ]
 }
