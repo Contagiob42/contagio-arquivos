@@ -47,6 +47,14 @@
       "capa": "capa.jpg",
       "imagens": ["parte-1.png", "parte-2.png", "parte-3.png"],
       "posicao": 6
+    },
+    {
+      "id": "zumbis-mutantes",
+      "titulo": "Zumbis Mutantes",
+      "descricao": "Conheça cada mutante, seus poderes e como enfrentar.",
+      "capa": "capa.jpg",
+      "imagens": ["parte-1.png", "parte-2.png", "parte-3.png", "parte-4.png"],
+      "posicao": 7
     }
   ]
 }
