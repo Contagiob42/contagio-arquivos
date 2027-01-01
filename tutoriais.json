@@ -31,6 +31,14 @@
       "capa": "capa.jpg",
       "imagens": ["parte-1.png", "parte-2.png", "parte-3.png", "parte-4.png", "parte-5.png"],
       "posicao": 4
+    },
+    {
+      "id": "missoes-e-talentos",
+      "titulo": "Missões e Talentos",
+      "descricao": "Cumpra missões, ganhe recompensas e evolua seu personagem com talentos.",
+      "capa": "capa.jpg",
+      "imagens": ["parte-1.png", "parte-2.png", "parte-3.png", "parte-4.png", "parte-5.png"],
+      "posicao": 5
     }
   ]
 }
